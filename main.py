@@ -3,7 +3,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.patches import ConnectionPatch
 import pandas as pd
-#hikolnolbi
+
 input_dates = pd.date_range('2025-01-01 08:00:00', periods=62, freq='12h').strftime('%d/%m')
 input_data = pd.DataFrame(np.random.randint(0, high=11, size=(62, 22)), index=input_dates,
                           columns=['negative emotions', 'anxiety', 'guilt', 'sorrow', 'irritability',
